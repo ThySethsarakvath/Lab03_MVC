@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "com.example.App",
+            "projectName": "student-management-javafx"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "com.example.App",
+            "projectName": "MvcJavaFXExample",
+            "vmArgs": "--module-path D:/JavaFX/javafx-sdk-23.0.2/lib --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
